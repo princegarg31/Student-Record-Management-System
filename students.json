@@ -1,0 +1,23 @@
+[
+    {
+        "roll": "02",
+        "name": "Prince Garg",
+        "course": "Python",
+        "marks": 91.0,
+        "grade": "A+"
+    },
+    {
+        "roll": "34",
+        "name": "Satyam",
+        "course": "Math",
+        "marks": 85.0,
+        "grade": "A"
+    },
+    {
+        "roll": "66",
+        "name": "Vansh",
+        "course": "Physics",
+        "marks": 76.0,
+        "grade": "B"
+    }
+]
