@@ -33,6 +33,3 @@ On some systems, use `python3 main.py` instead.
 - `PROJECT_REPORT.md` — project report draft
 - `TESTING_CHECKLIST.md` — steps to test the application
 - `students.json` — created automatically when records are saved
-
-## Important
-Run and test the application on your own computer before describing it as completed. Capture genuine screenshots of the running application for your submission. Do not claim that tests were passed unless you have actually performed them.
